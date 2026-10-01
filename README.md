@@ -8,7 +8,7 @@
 
 > 🌐 **Available in 9 languages:** [English](https://api.cabal-hunter.com/) · [Español](https://api.cabal-hunter.com/es) · [Português](https://api.cabal-hunter.com/pt) · [Français](https://api.cabal-hunter.com/fr) · [Deutsch](https://api.cabal-hunter.com/de) · [Nederlands](https://api.cabal-hunter.com/nl) · [中文](https://api.cabal-hunter.com/zh) · [日本語](https://api.cabal-hunter.com/ja) · [한국어](https://api.cabal-hunter.com/ko)
 
-Powered by [Cabal-Hunter](https://api.cabal-hunter.com) — **5 free scans/month**, or **250 with a free key** (one email). Then **$9/month for Unlimited** (fair use), or pay-as-you-go at $0.001 per scan — priced at cost. Pay by card, in USDC on Solana, or per-call via x402. Card subscriptions renew automatically and can be cancelled anytime at [/billing](https://cabal-hunter.com/billing). Prepaid via `POST /api/buy-key` + `X-API-Key` header. [Full pricing →](https://api.cabal-hunter.com/pricing)
+Powered by [Cabal-Hunter](https://api.cabal-hunter.com) — **5 free scans/month**, or **250 with a free key** (one email). Then **$9/month for 2,500 scans, or $99/month for Unlimited** (fair use), or pay-as-you-go at $0.01 per scan. Pay by card, in USDC on Solana, or per-call via x402. Card subscriptions renew automatically and can be cancelled anytime at [/billing](https://cabal-hunter.com/billing). Prepaid via `POST /api/buy-key` + `X-API-Key` header. [Full pricing →](https://api.cabal-hunter.com/pricing)
 
 ## ElizaOS quick start
 

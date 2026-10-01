@@ -10,8 +10,8 @@
  * evidence_txs[] — the signatures behind that cluster.
  *
  * 5 free scans/month with no key; 250/month with a free key (one email). Then
- * $9/month for Unlimited (fair use), or $0.001 USDC per scan via x402 on
- * Solana — priced at cost.
+ * $9/month for 2,500 scans, or $99/month for Unlimited (fair use), or $0.01 USDC per scan via x402 on
+ * Solana.
  */
 
 const API_BASE = process.env.CABAL_HUNTER_API ?? "https://api.cabal-hunter.com";
