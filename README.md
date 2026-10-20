@@ -69,7 +69,10 @@ console.log(report.recommendation, report.cabal_score, report.top_reasons);
 
 - **MCP (Claude Code / Claude Desktop / Cursor / VS Code):** `{"mcpServers": {"cabal-hunter": {"url": "https://api.cabal-hunter.com/mcp"}}}` — or the one-click buttons above.
 - **REST:** `curl "https://api.cabal-hunter.com/api/scan-cabal?mintAddress=<MINT>"` — [OpenAPI spec](https://api.cabal-hunter.com/openapi.json)
-- **Telegram:** [@TheCabalHunter_Bot](https://t.me/TheCabalHunter_Bot) — paste a mint, get the scan as a card, and watch a token you hold for a dump alert. Channel: [@CabalHunterAlerts](https://t.me/CabalHunterAlerts).
+- **Telegram:** [@TheCabalHunter_Bot](https://t.me/TheCabalHunter_Bot) — paste a mint for the scan as a card (including who bought in the first seconds after launch, and how many of them did the same on 50+ other launches we recorded), watch a token you hold for a dump alert, follow a dev to hear when it launches again, and `/wallet <address>` for a wallet case file. Free alerts channel: [@CabalHunterAlerts](https://t.me/CabalHunterAlerts).
+- **Chrome extension:** [Cabal Hunter in the Chrome Web Store](https://chromewebstore.google.com/detail/alkkongloagiciecbehakbjaehmianci) — opens in Chrome's side panel beside your trading terminal and reads the token, or the wallet, you are looking at, with every finding linked to its transaction.
+- **Wallet case files:** [cabal-hunter.com/wallet](https://cabal-hunter.com/wallet) — paste any wallet (a free key gives 10 lookups a month): the launches it bought in the first seconds, who it moves money with and where its funding came from. Plus a daily case file of a launch we watched live.
+- **Pro investigations ($99/month):** [cabal-hunter.com/investigate](https://cabal-hunter.com/investigate) — who keeps buying right before a given wallet, and its funding walked back until it reaches a labelled exchange.
 - **Human?** Free interactive 3D holder map: [api.cabal-hunter.com/map](https://api.cabal-hunter.com/map) — holders as crystals sized by supply share, clusters joined by beams, plus wallet addresses, Solscan receipts, live chart + trade links (Axiom · GMGN · DexScreener) on one screen.
 
 ## Cabal-Hunter everywhere
